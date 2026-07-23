@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nirvana</title>
+    <link rel="icon"href="./img/happy.png" type="image/x-icon">
+    <link rel="stylesheet" href="./css/index.css">
+</head>
+
+    <body>
+        <header class="header">
+            <div class="header-left">
+                <button onclick="toggleSidebar()">☰</button>
+                <a href="#">
+                    <img src="./img/nirvana.png" alt="Logo">
+                </a>
+            </div>
+
+            <div class="header-center">
+                <input type="search" placeholder="Search" id="search">
+                <button><img src="./img/search.svg" alt="Search"></button> 
+            </div>
+
+            <div class="header-right">
+                <button onclick="toggleBell()">
+                     <i class="bi bi-bell"></i>  🔔
+                </button>
+                <a href="#"><img src="./img/Pchan.png" alt="Profile"></a>
+                <aside class="bell hide" id="bell">
+                    <a href="#">one</a>
+                    <a href="#">two</a>
+                </aside>
+            </div>
+        </header>
+
+
+        <div class="container">
+
+            <aside class="sidebar hide" id="sidebar">
+                <a href="#"><p>Home</p></a>
+                <a href="#"><p>Trending</p></a>
+                <a href="#"><p>Subscriptions</p></a>
+                <a href="#"><p>Library</p></a>
+            </aside>
+
+            <main class="content" id="content">
+                
+
+                <div class="videos">
+
+                    <a href="watch.html?video=heart.mp4" class="card">
+                        <img src="./img/heart2.png" alt="Video 1">
+                        <h1>Heart shaped box</h1>
+                    </a>
+
+                    <a href="watch.html?video=sliver.mp4" class="card">
+                        <img src="./img/sliver.jpg" alt="Video 2">
+                        <h1>Sliver</h1>
+                    </a>
+
+                    <a href="watch.html?video=right.mp4" class="card">
+                        <img src="./img/right.jpg" alt="Video 3">
+                        <h1>You know you're right</h1>
+                    </a>
+                    
+                    <a href="watch.html?video=ape.mp4" class="card">
+                        <img src="./img/ape.png" alt="Video 4">
+                        <h1>Very ape</h1>
+                    </a>
+                    <a href="watch.html?video=way.mp4" class="card">
+                        <img src="./img/way.png" alt="Video 5">
+                        <h1>Something in the way</h1>
+                    </a>
+                    <a href="watch.html?video=apologies.mp4" class="card">
+                        <img src="./img/apologies.png" alt="Video 6">
+                        <h1>All apologies</h1>
+                    </a>
+                </div>
+
+
+  
+            </main>
+
+
+
+
+        </div>
+
+        <script src="./scrypt/index.js"></script>
+
+    </body>
+
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Watch Page</title>
+    <link rel="stylesheet" href="./css/index.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-left">
+            <button onclick="toggleSidebar()">☰</button>
+            <a href="index.html">
+                <img src="./img/nirvana.png" alt="Logo">
+            </a>
+        </div>
+        <div class="header-center">
+            <input type="search" placeholder="Search" id="search">
+            <button>🔍</button>
+        </div>
+
+        <div class="header-right">
+            <button onclick="toggleBell()">
+                🔔
+            </button>
+            <a href="#"><img src="./img/Pchan.png" alt="Profile"></a>
+            <aside class="bell hide" id="bell">
+                <a href="#">one</a>
+                <a href="#">two</a>
+            </aside>
+        </div>
+    </header>
+
+    
+ <div class="container">
+
+        <aside class="sidebar hide" id="sidebar">
+            <a href="#"><p>Home</p></a>
+            <a href="#"><p>Trending</p></a>
+            <a href="#"><p>Subscriptions</p></a>
+            <a href="#"><p>Library</p></a>
+        </aside>
+
+        <main class="watch-content" id="watch-content">
+
+            <div class="main-video">
+                <video id="player" controls>
+                    <source id="videoSource" src="" type="video/mp4">
+                </video>
+                <h2>Main Video</h2>
+            </div>
+
+            <section class="videos-content">
+
+                <a href="https://www.youtube.com/" class="card">
+                    <img src="./img/heart2.png" alt="Video 1">
+                    <h1>Heart Shaped Box</h1>
+                </a>
+
+                <a href="https://www.youtube.com/" class="card">
+                    <img src="./img/sliver.jpg" alt="Video 2">
+                    <h1>Sliver</h1>
+                </a>
+
+                <a href="https://www.youtube.com/" class="card">
+                    <img src="./img/right.jpg" alt="Video 3">
+                    <h1>You Know You're Right</h1>
+                </a>    
+
+                <a href="https://www.youtube.com/" class="card">
+                    <img src="./img/ape.png" alt="Video 4">
+                    <h1>Very Ape</h1>
+                </a>    
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="./scrypt/index.js"></script>
+</body>
+</html>

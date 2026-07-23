@@ -1,0 +1,224 @@
+body{
+    background-color: black;
+    margin: 0;
+    padding: 0;
+}
+
+.header{
+    color: white;
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+}
+
+/*RIGHT*/
+
+.header-right{
+    display: flex;
+    margin-right: 10px;
+}
+
+.header-right img{
+    width: 50px;
+    height: 50px;
+    border-radius: 100%;
+    padding: 5px;
+    margin: 0px 10px 0px 10px;
+    color: white;
+
+}
+.header-right button{
+    background-color: black;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.bell.hide {
+    display: none;
+}
+
+.bell {
+    position: fixed;
+    top: 60px;
+    right: 80px;
+    background-color: black;
+    border: 2px solid yellow;
+    border-radius: 10px;
+    width: 150px;
+    height: 150px;
+    padding: 10px;
+    transition: 0.3s;
+}
+
+
+/*LEFT*/
+.header-left{
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+}
+
+.header-left img{
+    width: 120px;
+    height: auto;
+    border-radius: 20%;
+    margin: 0px 10px 0px 10px;
+}
+
+.header-left button{
+    background-color: black;
+    color: white;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+
+
+/*CENTER*/
+.header-center{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: solid 2px gray;
+    border-radius: 20px;
+    padding: 5px;
+    background-color: white;
+}
+
+.header-center button{
+    background-color: white;
+    color: black;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+.header-center img{
+    width: 20px;
+    height: 20px;
+    font-size: 50px;
+}
+
+.header-center input{
+    border: none;
+    width: 400px;
+    outline: none;
+    font-size: 16px;
+    margin-left: 10px;
+}
+
+button:hover {
+    
+    opacity: 0.7;
+}
+
+/* MAIN */
+
+.content {
+    flex: 1;
+    padding: 20px;
+}
+
+.content{
+    color: white;   
+}
+.container {
+    color: white;
+    display: flex;
+}
+/* MAIN IMAGES */
+
+.videos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+
+.card {
+    display: block;
+    padding: 10px;
+    border-radius: 20px;
+    background-color: #222;
+    color: white;
+    text-decoration: none;
+
+    transition: 
+        transform 0.25s ease,
+        background-color 0.25s ease,
+        box-shadow 0.25s ease,
+        color 0.25s ease;
+}
+
+.card h1 {
+    color: inherit;
+    margin-top: 10px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 15px;
+    display: block;
+    transition: transform 0.25s ease;
+}
+
+.card:hover {
+    background-color: yellow;
+    color: black;
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+}
+
+.card:hover img {
+    transform: scale(1.03);
+}
+
+
+
+/* SIDEBAR */
+.sidebar {
+    position: fixed;
+    background-color: black;
+    width: 150px;
+    height: 100%;
+    padding: 10px;
+    border-right: 1px solid yellow;
+    transform: translateX(0);
+    transition:.3s;
+    
+}
+
+.sidebar.hide {
+    transform: translateX(-100%);
+}
+
+.sidebar p {
+    margin: 8px 0;
+    padding: 6px 8px;
+    border-radius: 6px;
+    color: white;
+}
+
+.sidebar p:hover {
+    background-color: yellow;
+    color: black;
+}
+
+
+/* WATCH CONTENT */
+
+.watch-content {
+    margin: 20px;
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 24px;
+
+}
+
+video {
+    width: 100%;
+    border-radius: 20px;
+}
